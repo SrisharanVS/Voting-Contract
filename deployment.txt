@@ -1,0 +1,62 @@
+{
+  read: {},
+  simulate: {},
+  createEventFilter: {},
+  getEvents: {},
+  watchEvent: {},
+  write: {},
+  estimateGas: {},
+  address: '0xb56bac7f8efe0fdcd2f7203dc6104f4fb4c27e2c',
+  abi: [
+    {
+      inputs: [Array],
+      stateMutability: 'nonpayable',
+      type: 'constructor'
+    },
+    { inputs: [], name: 'AlreadyVoted', type: 'error' },
+    { inputs: [], name: 'InvalidNullifier', type: 'error' },
+    {
+      anonymous: false,
+      inputs: [Array],
+      name: 'VoteCast',
+      type: 'event'
+    },
+    {
+      inputs: [],
+      name: 'GROUP_ID',
+      outputs: [Array],
+      stateMutability: 'view',
+      type: 'function'
+    },
+    {
+      inputs: [Array],
+      name: 'nullifierHashes',
+      outputs: [Array],
+      stateMutability: 'view',
+      type: 'function'
+    },
+    {
+      inputs: [Array],
+      name: 'verifyLegacyAndExecute',
+      outputs: [],
+      stateMutability: 'nonpayable',
+      type: 'function'
+    },
+    {
+      inputs: [Array],
+      name: 'votes',
+      outputs: [Array],
+      stateMutability: 'view',
+      type: 'function'
+    },
+    {
+      inputs: [],
+      name: 'worldIdRouter',
+      outputs: [Array],
+      stateMutability: 'view',
+      type: 'function'
+    }
+  ]
+}
+Deployed at: 0xb56bac7f8efe0fdcd2f7203dc6104f4fb4c27e2c
+
